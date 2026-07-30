@@ -3,8 +3,8 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // URL de checkout (placeholder configurável para integração futura)
-  const CHECKOUT_URL = '#oferta';
+  // URL de checkout da Kiwify
+  const CHECKOUT_URL = 'https://pay.kiwify.com.br/0UiUXpE';
 
   // Configura todos os botões de compra para a URL de checkout
   const checkoutButtons = document.querySelectorAll('.js-checkout-btn');
